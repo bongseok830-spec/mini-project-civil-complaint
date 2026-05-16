@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <title>민원 접수 관리 시스템</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>[민원 접수 관리 시스템]</h1>
+
+    <form id="민원접수시스템">
+      <div id="민원접수">
+        <h3>📝 민원 접수</h3>
+        이름:
+        <input type="text" id="이름" placeholder="이름을 입력하세요" required />
+        유형:
+        <select id="유형" required>
+          <option value="">선택</option>
+          <option value="배수로 파손">배수로 파손</option>
+          <option value="가로등 고장">가로등 고장</option>
+          <option value="도로 포장">도로 포장</option>
+          <option value="누수 신고">누수 신고</option>
+        </select>
+        동:
+        <input type="text" id="동" placeholder="동을 입력하세요" required />
+        <label> <input type="checkbox" id="긴급여부" /> 긴급 </label>
+        <button type="submit">접수</button>
+      </div>
+    </form>
+
+    <div id="현황">
+      <h3>📊 현황</h3>
+      <p id="현황전체" type="button"></p>
+      <p id="현황긴급" type="button"></p>
+      <p id="현황일반" type="button"></p>
+    </div>
+
+    <div id="필터">
+      <h3>🔍 필터</h3>
+      <button type="button" id="필터전체">전체</button>
+      <button type="button" id="필터긴급">긴급만</button>
+      <button type="button" id="필터일반">일반만</button>
+    </div>
+
+    <div id="민원목록">
+      <h3>📋 민원 목록</h3>
+      <div id="목록결과"></div>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
